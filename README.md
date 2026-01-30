@@ -7,3 +7,6 @@
  
 2. Run the app:
    `npm run dev`
+
+
+Live : https://vyomgaruder.netlify.app/
